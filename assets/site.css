@@ -126,6 +126,25 @@ button {
 }
 button:disabled { opacity: 0.6; cursor: progress; }
 
+/* A link that acts as the page's one main button (the invitation page). */
+a.button {
+  display: inline-block;
+  min-height: 48px;
+  padding: 13px 26px;
+  border-radius: 24px;
+  background: var(--fill);
+  color: var(--on-fill);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+/* Invitation: the app icon, one button, two steps. */
+.invite { text-align: center; }
+.invite .app-icon { display: block; margin: 0 auto 20px; border-radius: 18px; }
+.invite h2 { margin-top: 28px; }
+.invite .steps { text-align: left; display: inline-block; margin: 0 auto 16px; padding-left: 1.4em; }
+.invite .note { color: var(--soft); font-size: 15px; }
+
 nav.links, footer {
   color: var(--soft);
   font-size: 15px;

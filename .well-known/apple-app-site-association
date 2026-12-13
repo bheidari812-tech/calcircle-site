@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["AFA4HS977K.de.caloriecircle.app", "AFA4HS977K.de.caloriecircle.app.dev"],
+        "components": [
+          { "/": "/i", "comment": "Circle-Einladung (ohne Schrägstrich)" },
+          { "/": "/i/*", "comment": "Circle-Einladung: calcircleapp.com/i/#<Token>" }
+        ]
+      }
+    ]
+  }
+}
