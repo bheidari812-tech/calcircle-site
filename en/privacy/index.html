@@ -87,7 +87,7 @@ Email: <a href="mailto:support@calcircleapp.com">support@calcircleapp.com</a></p
 <p><strong>Never shared:</strong> weight, supplements, training days, recipes, your own foods and the entries of your diary.</p>
 <p><strong>Legal basis:</strong> Daily nutrition and step values may allow conclusions about your health. We process them on the server only with your explicit consent (Art. 9(2)(a) and Art. 6(1)(a) GDPR), which you give per person and category and can withdraw in the app at any time with effect for the future. Otherwise Art. 6(1)(b) GDPR.</p>
 <h2>8. Where the data is kept and for how long</h2>
-<p><strong>Supabase</strong> (Supabase Inc., USA) runs the account and Circle service for us as a processor. The database is located in Frankfurt am Main, Germany (Amazon Web Services, region eu-central-1). As the provider is based in the USA, access from the USA cannot be ruled out. The basis is the provider's data processing agreement (Art. 28 GDPR, part of its terms of service) and the European Commission's standard contractual clauses agreed in it (Art. 46(2)(c) GDPR).</p>
+<p><strong>Supabase</strong> (Supabase Inc., USA) runs the account and Circle service and the website's beta signup for us as a processor. The database is located in Frankfurt am Main, Germany (Amazon Web Services, region eu-central-1). As the provider is based in the USA, access from the USA cannot be ruled out. The basis is the provider's data processing agreement (Art. 28 GDPR, part of its terms of service) and the European Commission's standard contractual clauses agreed in it (Art. 46(2)(c) GDPR).</p>
 <table>
 <thead><tr><th scope="col">Data</th><th scope="col">Retention</th></tr></thead>
 <tbody>
@@ -102,6 +102,8 @@ Email: <a href="mailto:support@calcircleapp.com">support@calcircleapp.com</a></p
 <tr><td>provider backups</td><td>none; the provider makes no backups on the plan we use</td></tr>
 <tr><td>our own encrypted backup before maintenance of the database</td><td>at most 14 days</td></tr>
 <tr><td>account emails at the email provider</td><td>30 days</td></tr>
+<tr><td>beta signup (email address, device, language, consent)</td><td>until the end of the beta, at most 12 months after signing up; at once on request</td></tr>
+<tr><td>abuse counter of the beta signup (check value derived from the IP address)</td><td>1 hour</td></tr>
 </tbody>
 </table>
 <p>Logs serve operation and security (Art. 6(1)(f) GDPR).</p>
@@ -119,6 +121,9 @@ A data processing agreement with Resend is in place (Art. 28 GDPR, part of its t
 <h2>12. Website calcircleapp.com</h2>
 <p>The website is hosted for us by GitHub Pages (GitHub Inc., USA; transfer to the USA as described above for GitHub). When you visit it, the host processes your IP address, the time, the page requested and details of your browser in order to deliver and secure the site (Art. 6(1)(f) GDPR); retention: according to GitHub's rules (GitHub General Privacy Statement). The website sets no cookies and loads no third-party fonts, scripts or content.</p>
 <p><strong>Confirmation page:</strong> The code from your confirmation email is in the link after the "#" character. Your browser does not send this part to the web server. Only when you tap the confirm button does the page send the code to our sign-in service (Supabase); it ends the session this creates right away. Nothing is stored in the browser.</p>
+<p id="beta"><strong>Beta signup:</strong> If you sign up under "Sign up for the beta", we store your email address, your device (iPhone or Android), the language of the page and the time and version of your consent. The only purpose is to send you a personal invitation to the beta – for iPhone through Apple's TestFlight, for Android once testing starts. There is no newsletter and no advertising, and we do not pass the data on. The legal basis is your consent (Art. 6(1)(a) GDPR). You can withdraw it at any time with effect for the future; an email to <a href="mailto:support@calcircleapp.com">support@calcircleapp.com</a> is enough, and we delete the entry. Otherwise we delete it after the end of the beta, at most 12 months after you signed up. The form sends the details directly to our server at Supabase (see section 8). We send the invitation by hand from our support address (see section 10); Apple's privacy policy applies to TestFlight.</p>
+<p>To prevent abuse, the server counts signup attempts per internet connection. For this it derives a non-reversible check value from your IP address with a secret key and deletes it after one hour; the IP address itself is not stored (Art. 6(1)(f) GDPR).</p>
+<p><strong>"Discover" page:</strong> Your answers are kept only in the open browser tab (session storage) so that "back" works. They do not leave your device and are gone when you close the tab.</p>
 <h2>13. No ads, no tracking, no analytics</h2>
 <p>The app shows no ads, does not track you across other companies' apps and websites, and contains no analytics or crash reporting services. We only receive crash reports and feedback if you share them through Apple – for example with the iOS setting "Share With App Developers" or through TestFlight. Apple's privacy policy applies to that.</p>
 <h2>14. Your rights</h2>
