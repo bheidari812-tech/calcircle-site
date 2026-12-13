@@ -1,0 +1,1 @@
+document.querySelectorAll(`[data-sheet]`).forEach(e=>{e.addEventListener(`click`,t=>{let n=t.target;n.closest(`[data-buy]`)&&e.classList.add(`is-asked`),n.closest(`[data-later]`)&&e.classList.toggle(`is-dismissed`)})});

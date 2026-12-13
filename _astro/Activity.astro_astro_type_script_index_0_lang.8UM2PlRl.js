@@ -1,0 +1,1 @@
+import{n as e}from"./activity.B9mdp4zC.js";document.querySelectorAll(`[data-portal]`).forEach(e);

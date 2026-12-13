@@ -1,0 +1,4 @@
+Contact: mailto:support@calcircleapp.com
+Expires: 2027-12-01T00:00:00.000Z
+Preferred-Languages: de, en
+Canonical: https://calcircleapp.com/.well-known/security.txt
