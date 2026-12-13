@@ -67,7 +67,7 @@ export function copy(state, type) {
         "Bestätigt",
         change
           ? "Deine neue Anmeldeadresse ist aktiv. Melde dich in CalCircle ab jetzt mit ihr an."
-          : "Deine E-Mail-Adresse ist bestätigt. Öffne CalCircle und melde dich unter „Freunde“ mit deiner E-Mail-Adresse an.",
+          : "Deine E-Mail-Adresse ist bestätigt. Öffne CalCircle und melde dich im Circle mit deiner E-Mail-Adresse an.",
         null,
       ];
     case "partial":
