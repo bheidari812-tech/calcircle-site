@@ -14,21 +14,21 @@
 </head>
 <body>
 <main class="doc">
-<!-- Source: Validation/build9/DATENSCHUTZERKLAERUNG.md (app repository). Change both language versions together. -->
+<!-- Keep both language versions and their protected distribution copies in sync. -->
 <header>
 <a class="brand" href="/">CalCircle</a>
 <p class="meta"><a href="/datenschutz/" hreflang="de" lang="de">Deutsche Fassung</a></p>
 <h1>Privacy Policy</h1>
 </header>
 <p><strong>CalCircle</strong> (formerly CalorieCircle) – iPhone app and the website calcircleapp.com<br>
-Last updated: 13 December 2026</p>
+Updated 14 December 2026</p>
 <p><em>The German version is authoritative.</em></p>
 <section class="summary" aria-label="In short">
 <h2>In short</h2>
 <ul>
-<li>Your diary and everything you log stay on your device. You do not need an account for that.</li>
+<li>You can keep your diary without an account. The app stores it on your device. With an account, only the diary information you choose to share reaches selected friends through Circle.</li>
 <li>An account is optional. It only serves the Circle: friendships and what you show selected friends.</li>
-<li>Only what you switch on for a particular person is shared. Everything starts switched off.</li>
+<li>Sharing is off by default. A friendship alone shares no entries. If you explicitly share today’s meals, access expires at midnight. Available options depend on your app version and the features enabled.</li>
 <li>No ads, no tracking, no analytics.</li>
 </ul>
 </section>
@@ -40,24 +40,24 @@ Germany<br>
 Email: <a href="mailto:support@calcircleapp.com">support@calcircleapp.com</a></p>
 <p>For privacy questions, contact us at <a href="mailto:support@calcircleapp.com">support@calcircleapp.com</a>.</p>
 <h2>2. Without an account: data on your device</h2>
-<p>Your diary, foods, favourites, corrections, goals, water, your own weight entries, supplements, training days, recipes, settings and the details for the calorie calculator are stored only on your device. We do not receive this data.</p>
+<p>The app stores your diary, foods, favourites, corrections, goals, water, weight entries, supplements, training days, recipes, settings and calorie calculator details on your device. Having an account does not transfer your diary between devices. See section 5 for online search and section 7 for optional sharing.</p>
 <ul>
-<li><strong>Backups:</strong> If you use iCloud Backup or back up your iPhone to a computer, iOS includes the app's data in that backup. Apple stores it under the terms of your Apple Account; we have no access to it.</li>
+<li><strong>Device backups.</strong> Depending on your settings, iOS may include local app data in a device backup on your computer or with Apple. We cannot access it. Your Apple Account terms apply to backups with Apple.</li>
 <li><strong>Data backup file:</strong> The app creates a backup file only when you ask for it, in its "Datensicherungen" folder (Files › On My iPhone). It leaves the device only if you share it, or as part of your device backup.</li>
 <li><strong>Widgets:</strong> For the widgets, the app keeps today's totals, your goals and today's steps in a protected area on the device.</li>
-<li><strong>Deletion:</strong> You delete entries in the app. When you delete the app, iOS removes all its data from the device.</li>
+<li><strong>Deletion.</strong> You can delete entries in the app. Deleting the app removes its local files. It does not end sharing on the server. Keychain items and existing backups may remain.</li>
 </ul>
 <p>Legal basis, to the extent the GDPR applies here at all: Art. 6(1)(b) GDPR.</p>
 <h2>3. Apple Health</h2>
 <p>Only if you allow it in iOS does the app read your <strong>step count</strong> and <strong>body weight</strong> from Apple Health. It writes nothing to Apple Health.</p>
 <ul>
-<li>Your weight from Health never leaves the device.</li>
-<li>The app transmits your steps only if you explicitly share them with a particular person (section 7).</li>
-<li>You can revoke access at any time in the Health app (Profile › Apps › CalCircle) or in the iOS Settings.</li>
+<li>CalCircle processes weight read from Apple Health only on this device. It is neither sent to Circle nor included in the backup file the app creates.</li>
+<li>Permission to read Health data does not give friends access. Only your separate consent for each person allows us to send daily step counts through Supabase for comparisons and joint step challenges, including in the background (section 7).</li>
+<li>You can stop read access in Apple Health or iOS Settings at any time. Also revoke sharing in Circle to end access to step counts already sent.</li>
 </ul>
 <h2>4. Camera and photos</h2>
-<p>The camera is used to scan barcodes and to photograph nutrition labels; you can also pick a photo from your library. Recognition runs on the device (Apple Vision). Photos are neither stored nor transmitted.</p>
-<p>If you choose a <strong>profile picture</strong> with an account, we store a small version (at most 160 pixels, without image metadata such as the location) on our server (section 6).</p>
+<p>You can use the camera or a photo from your library for barcodes and nutrition labels. Recognition runs on the device using Apple Vision. CalCircle does not store or send these photos.</p>
+<p>If you choose a <strong>profile picture</strong> with an account, the iPhone app uploads the crop you confirm as a JPEG up to 512 × 512 pixels. Original image metadata such as location is omitted. You can replace or delete the picture.</p>
 <h2>5. Food search and product database</h2>
 <p><strong>Online search:</strong> When you enter a search term (two characters or more) or scan a barcode that is not already among your saved foods, the app queries the free food database <strong>Open Food Facts</strong> (Open Food Facts, Paris, France – openfoodfacts.org). Open Food Facts receives the search term or barcode, your IP address and the app version, but no diary data and no account data. Open Food Facts processes these requests as an independent controller under its own privacy policy. Without internet access the app uses its built-in catalogue. Legal basis: Art. 6(1)(b) GDPR.</p>
 <p><strong>Product database updates:</strong> The app regularly downloads updates of its built-in product database from <strong>GitHub</strong> (GitHub Inc., USA), also in the background. GitHub receives your IP address and technical details of the request, no content from the app. The purpose is up-to-date product data; the legal basis is our legitimate interest (Art. 6(1)(f) GDPR). For the transfer to the USA the basis is the EU-U.S. Data Privacy Framework (adequacy decision of the European Commission, Art. 45 GDPR) where the provider is certified under it, otherwise the European Commission's standard contractual clauses (Art. 46(2)(c) GDPR).</p>
@@ -69,44 +69,55 @@ Email: <a href="mailto:support@calcircleapp.com">support@calcircleapp.com</a></p
 <li><strong>Google:</strong> Google sends us an identifier, your email address and – as part of Google's standard sign-in – the name of your Google Account and a link to your Google profile picture. The app does not use the name or picture, but they remain stored with the sign-in data until the account is deleted.</li>
 <li><strong>Session:</strong> Your sign-in is kept in your device's keychain, on this device only. On the server, the sign-in service stores the session with technical details such as IP address and device or browser identifier (user agent).<br></li>
 <li><strong>Profile:</strong> username, profile name and, if you like, a profile picture; plus the setting whether people can find you by username (off at first).</li>
-<li><strong>Who sees what:</strong> Your friends see your profile name, username and profile picture. If you allow people to find you, a signed-in person who enters your exact username sees your profile name and username. Open requests show name and username, no picture.<br></li>
+<li><strong>Visibility.</strong> You and your confirmed friends can see your profile name, username and picture. Signed-in users see only your profile name and username in optional exact username search and pending requests. The app may hold pictures in memory and compare their versions with the server. It discards the displayed picture when the server no longer confirms access.</li>
 </ul>
 <p>Legal basis: Art. 6(1)(b) GDPR.</p>
 <h2>7. Circle: friends, sharing, reactions, challenges</h2>
 <p><strong>Friendships:</strong> We store friendships, open requests and blocks. After a request is declined or a friendship removed, a waiting period of seven days applies during which no new request is possible.</p>
-<p><strong>Invite links:</strong> You create an invite link yourself and share it through an app of your choice. The server only keeps a check value (hash) of the code. A link is valid for seven days and one request; you can revoke it under "Mein Konto".</p>
-<p><strong>Sharing – per person, everything off at first:</strong></p>
+<p><strong>Invitation links.</strong> You create a link and share it through an app you choose. Your messaging provider may also receive the link. Each link is valid for seven days and one successful request. Someone who receives a forwarded link could use it first. Check the profile before accepting. Neither an invitation nor acceptance shares nutrition data or steps.</p>
+<p>The code after “#” does not reach the web server when the page loads. Our account service receives the code on redemption. The invitations table contains a hash of the code, the associated account and the expiry time. The app may save a link code on the device and discards it at the next check seven days after opening. This does not extend its validity.</p>
+<p>Where additional links are supported, several can be valid at once. You can revoke all open links together under “My account”. A replacement link from an older app can also invalidate all previous links. Existing requests are separate.</p>
+<p><strong>Sharing with each person.</strong> Each of you decides independently and can skip the selection. “Select all daily values” covers only calories, macros and active days. Steps, automatic updates and meals each require a separate decision. Check your choices before saving.</p>
 <ul>
-<li><strong>Calories and macros:</strong> If you switch them on for a person and tap "Jetzt teilen" (share now), the app transmits today's totals: calories and protein, carbohydrates and fat – only the categories you enabled. Individual entries, foods, meals or times are not transmitted.</li>
-<li><strong>Activity:</strong> whether you logged anything that day. This produces your shared streak and a weekly goal for two.</li>
+<li><strong>Calories and macros.</strong> You choose calories and daily totals of protein, carbohydrates and fat separately. Manually sending these totals does not include individual foods. The preview shows recipients. Where supported, you can send to one person. A group send delivers each eligible person’s chosen categories. Closing the preview does not undo saved permissions.</li>
+<li><strong>Active days.</strong> The other person can tell whether you logged anything that day. This enables a shared streak and weekly goal.</li>
+<li><strong>Automatic daily values.</strong> When available and confirmed by you, this iPhone updates selected daily values from today onwards, including earlier entries on each day. The app sends on opening, when returning to the app and on changes in the foreground. It sends the date and your diary’s time zone to identify the day. Your confirmation applies to this device and your current sign-in. To switch devices, stop automatic updates and confirm again.</li>
+<li><strong>Meals for today only.</strong> Where available, you can grant the selected person separate access for today. When you confirm, we send all foods already logged today with a positive amount to our server. Later additions, edits and deletions become visible once this iPhone successfully sends them. An initially empty day can fill up this way.</li>
 <li><strong>Steps:</strong> After you explicitly confirm it for a person, the app transmits your complete daily step count from Apple Health from the chosen day on, together with the time of the last update – automatically in the background as long as the sharing is on. The server also stores a random identifier of the device that reports the steps (not an advertising or manufacturer ID) and that device's time zone, so that days are counted correctly.</li>
 </ul>
+<p><strong>What meal sharing shows.</strong> When opening the details, the person sees the date, meal, food name, quantity, unit, calories and available protein, carbohydrate and fat values. The open view may refresh. Custom food and recipe names may reveal personal information. Individual values can be added up even if you have switched off daily totals. This copy does not include separate notes, photos, barcodes, recipe instructions, entry times, weight, water or Apple Health data.</p>
+<p>The copy is for your account and the selected person. When you enable sharing, the app sends your diary’s time zone. We store the date, permission identifier and expiry time. Access ends on confirmed withdrawal or at the next midnight in that time zone, whichever comes first. Travel does not change this. Previous days are excluded. Tomorrow you decide again.</p>
 <p>The person you share with sees calories and macros for the last seven days, and your steps in the ranking (today, seven days, month) and in joint step challenges.</p>
-<p><strong>Reactions, weekly goal, challenges:</strong> A friend can react to a shared day with one of three symbols; you see the reaction. We keep weekly goals and step challenges for two until you end them, or until one day after they end.</p>
-<p><strong>Taking it back:</strong> When you switch a sharing off, we delete the values shared with it from the server immediately. If you end a friendship or block someone, all sharing between you ends and the shared values are deleted. We cannot take back what the other person has already seen (for example on a screenshot).</p>
-<p><strong>Never shared:</strong> weight, supplements, training days, recipes, your own foods and the entries of your diary.</p>
-<p><strong>Legal basis:</strong> Daily nutrition and step values may allow conclusions about your health. We process them on the server only with your explicit consent (Art. 9(2)(a) and Art. 6(1)(a) GDPR), which you give per person and category and can withdraw in the app at any time with effect for the future. Otherwise Art. 6(1)(b) GDPR.</p>
+<p><strong>Reactions, weekly goals and challenges.</strong> Friends can react to a shared day with one of three symbols. You see the reaction. Joint weekly goals last until you end them. For step challenges we store the two accounts, proposal, target and, after acceptance, the start date and duration. We calculate progress from shared step counts.</p>
+<p><strong>Withdrawal.</strong> Switch off sharing in the profile and save. Once the server processes your withdrawal, it removes the affected values for that person from the active system. Turning off automatic updates alone does not delete daily values. Revoke the categories to do that. Revoking a daily category also stops automatic updates for that permission. Revoke meals and daily totals separately. Removing a friend, blocking someone or deleting an account ends all sharing between you.</p>
+<p>If your app offers “Revoke all my sharing”, you can end all outgoing sharing, including steps and open invitation links, even when your list has not loaded. Friendships remain. If you also want to grant new permissions, confirm them again after withdrawal.</p>
+<p><strong>Offline.</strong> On failure, the last sent version may remain accessible until confirmed withdrawal or expiry. An open view may still show older values. We cannot retrieve what someone has already seen or saved as a screenshot. Check confirmation and retry if necessary. Signing out or deleting the app does not revoke sharing.</p>
+<p>In versions supporting pending withdrawals, the app saves your account reference, type of withdrawal and, where needed, the other person’s identifier in this device’s keychain, without measurements or meals. It retries on reconnection or when the same account signs in again. It removes the pending item after confirmation. If local storage fails, check your sharing online before closing the app.</p>
+<p><strong>Protection against outdated submissions.</strong> For automatic daily values and today’s meals the app keeps separate confirmations, versions, write keys, counters and checksums outside regular device backups. The server verifies the session and write permission and stores the permission version, transmission status and verification values. A conflict may require you to confirm your choice again. Body weight, supplement records, training days and recipe instructions are outside all Circle sharing options.</p>
+<p><strong>Legal basis.</strong> Nutrition data including custom names and step counts may reveal information about your health. We process them for the display or comparison you choose in Circle only with your explicit consent per person and category under Art. 6(1)(a) and Art. 9(2)(a) GDPR. You may withdraw at any time for the future. You can use the local diary regardless of your decision. Otherwise Art. 6(1)(b) GDPR applies.</p>
 <h2>8. Where the data is kept and for how long</h2>
 <p><strong>Supabase</strong> (Supabase Inc., USA) runs the account and Circle service and the website's beta signup for us as a processor. The database is located in Frankfurt am Main, Germany (Amazon Web Services, region eu-central-1). As the provider is based in the USA, access from the USA cannot be ruled out. The basis is the provider's data processing agreement (Art. 28 GDPR, part of its terms of service) and the European Commission's standard contractual clauses agreed in it (Art. 46(2)(c) GDPR).</p>
 <table>
 <thead><tr><th scope="col">Data</th><th scope="col">Retention</th></tr></thead>
 <tbody>
 <tr><td>account, sign-in data, profile, friendships, sharing settings</td><td>until you delete the account or change them</td></tr>
-<tr><td>shared calories, macros, activity and reactions</td><td>8 days; for a running joint streak only the “active” mark of its days remains until the streak ends</td></tr>
-<tr><td>shared steps</td><td>34 days</td></tr>
-<tr><td>step challenges</td><td>until one day after they end</td></tr>
-<tr><td>invite link</td><td>valid for at most seven days; deleted when redeemed, replaced, revoked or with the account</td></tr>
+<tr><td>Shared daily values and reactions</td><td>Today and the preceding seven UTC calendar days. The app displays seven days. The “active” flag for an ongoing joint streak may remain until it ends.</td></tr>
+<tr><td>Shared meals</td><td>Access ends on confirmed withdrawal or at midnight in the time zone used when enabled, whichever comes first. A job scheduled every minute deletes expired copies. A delay does not extend access.</td></tr>
+<tr><td>Shared step counts</td><td>Today and the preceding 34 calendar days in the reporting device’s time zone. The period you see may be shorter depending on permissions and the view.</td></tr>
+<tr><td>Step challenges</td><td>Until ended or through the second UTC calendar day after the last challenge day. Open proposals remain until decided or cancelled.</td></tr>
+<tr><td>Invitation links</td><td>Each is valid for up to seven days. Redemption, replacement, revocation or account deletion removes the affected links.</td></tr>
 <tr><td>waiting period after a declined request or removed friendship</td><td>seven days</td></tr>
 <tr><td>sign-in service log (email, account ID, action, IP address, time)</td><td>30 days; deleted at once when the account is deleted</td></tr>
 <tr><td>technical server logs (IP address, time, request)</td><td>1 day</td></tr>
-<tr><td>provider backups</td><td>none; the provider makes no backups on the plan we use</td></tr>
+<tr><td>Database provider backups</td><td>Our current plan does not give us a regular project backup to restore.</td></tr>
 <tr><td>our own encrypted backup before maintenance of the database</td><td>at most 14 days</td></tr>
 <tr><td>account emails at the email provider</td><td>30 days</td></tr>
 <tr><td>beta signup (email address, device, language, consent)</td><td>until the end of the beta, at most 12 months after signing up; at once on request</td></tr>
 <tr><td>abuse counter of the beta signup (check value derived from the IP address)</td><td>1 hour</td></tr>
 </tbody>
 </table>
-<p>Logs serve operation and security (Art. 6(1)(f) GDPR).</p>
+<p>Hourly jobs remove expired invitations and clean up older daily values, steps and challenges. Service interruptions can delay technical deletion. Our encrypted maintenance backups may contain deleted or expired data for up to 14 days after backup. Friends cannot access them. Authorised operators and service providers may need access to server data to operate the service.</p>
+<p>Logs are used for operations and security (Art. 6(1)(f) GDPR).</p>
 <h2>9. Account emails</h2>
 <p>We send confirmation, recovery and notice emails about your account through <strong>Resend</strong> (Resend Inc., USA) as a processor; sending runs through the EU region (Ireland). Resend receives your email address and the content of the email. The emails contain no tracking pixels and no tracked links; the logo is embedded in the email and not loaded from a server. Legal basis: Art. 6(1)(b) GDPR.<br>
 A data processing agreement with Resend is in place (Art. 28 GDPR, part of its terms of service). Resend is certified under the EU-U.S. Data Privacy Framework (Art. 45 GDPR); the European Commission's standard contractual clauses apply in addition.</p>
@@ -114,18 +125,19 @@ A data processing agreement with Resend is in place (Art. 28 GDPR, part of its t
 <p>If you write to us, for example at <a href="mailto:support@calcircleapp.com">support@calcircleapp.com</a>, we process your address and your message in order to reply (Art. 6(1)(b) or (f) GDPR). Our mailbox is operated by Spacemail (Spaceship, Inc., USA) as a processor; for the transfer to the USA the basis is the EU-U.S. Data Privacy Framework (adequacy decision of the European Commission, Art. 45 GDPR) where the provider is certified under it, otherwise the European Commission's standard contractual clauses (Art. 46(2)(c) GDPR). We delete the correspondence once it is settled and no retention obligation applies.</p>
 <h2>11. Deleting your account</h2>
 <p>You can delete your account in the app at any time: <strong>Circle › Mein Konto › Konto löschen</strong>. For your security you confirm your sign-in once more.</p>
-<p><strong>Deleted immediately:</strong> account and sign-in data, profile and profile picture, friendships, requests and blocks, all sharing settings and shared values, reactions, weekly goals, challenges, your invite link, and the device identifier and time zone used for step sharing. Your friends no longer see you. If you signed in with Apple, we revoke the sign-in at Apple where technically possible; otherwise the app tells you how to remove it yourself (iOS Settings › your name › Sign in with Apple).</p>
-<p><strong>What remains for a while:</strong> entries in the sign-in service log with email address and account ID (up to 30 days, deleted at once when the account is deleted), technical server logs (1 day), our own backups before maintenance (at most 14 days) and sent account emails at the email provider (30 days). We do not use this data any further; it is deleted automatically when these periods end.<br></p>
+<p><strong>After confirmed account deletion</strong> we remove your account, sign-in data, profile and picture, friendships, requests, blocks, sharing settings, shared daily values and meal copies, reactions, weekly goals, challenges, invitation links and device and permission identifiers from the active system. The app attempts to remove pending withdrawals for that account. Your friends can no longer see you. If you signed in with Apple, we revoke that sign-in at Apple where technically possible. Otherwise the app explains how to remove the connection yourself.</p>
+<p><strong>What remains for a while.</strong> Technical server logs remain for one day, encrypted maintenance backups for up to 14 days and account emails with the provider for 30 days. The separate sign-in history is deleted with the account.</p>
 <p><strong>Not affected:</strong> Your diary on the device stays until you delete it or the app. The connection in your Google Account remains until you remove it there (Google Account › Security › Third-party apps &amp; services).</p>
 <p>Signing out only ends the session on this device; your account remains.</p>
 <h2>12. Website calcircleapp.com</h2>
 <p>The website is hosted for us by GitHub Pages (GitHub Inc., USA; transfer to the USA as described above for GitHub). When you visit it, the host processes your IP address, the time, the page requested and details of your browser in order to deliver and secure the site (Art. 6(1)(f) GDPR); retention: according to GitHub's rules (GitHub General Privacy Statement). The website sets no cookies and loads no third-party fonts, scripts or content.</p>
 <p><strong>Confirmation page:</strong> The code from your confirmation email is in the link after the "#" character. Your browser does not send this part to the web server. Only when you tap the confirm button does the page send the code to our sign-in service (Supabase); it ends the session this creates right away. Nothing is stored in the browser.</p>
 <p id="beta"><strong>Beta signup:</strong> If you sign up under "Sign up for the beta", we store your email address, your device (iPhone or Android), the language of the page and the time and version of your consent. The only purpose is to send you a personal invitation to the beta – for iPhone through Apple's TestFlight, for Android once testing starts. There is no newsletter and no advertising, and we do not pass the data on. The legal basis is your consent (Art. 6(1)(a) GDPR). You can withdraw it at any time with effect for the future; an email to <a href="mailto:support@calcircleapp.com">support@calcircleapp.com</a> is enough, and we delete the entry. Otherwise we delete it after the end of the beta, at most 12 months after you signed up. The form sends the details directly to our server at Supabase (see section 8). We send the invitation by hand from our support address (see section 10); Apple's privacy policy applies to TestFlight.</p>
-<p>To prevent abuse, the server counts signup attempts per internet connection. For this it derives a non-reversible check value from your IP address with a secret key and deletes it after one hour; the IP address itself is not stored (Art. 6(1)(f) GDPR).</p>
+<p>To prevent abuse, the server counts signup attempts per internet connection. It derives a non-reversible check value from your IP address using a secret key. We do not store the IP address itself in the counter table (Art. 6(1)(f) GDPR).</p>
+<p><strong>Timing of technical deletion.</strong> The counter is still subject to the one-hour limit. For signups the deadline remains the end of the beta or twelve months after signup, whichever comes first. Technical deletion may be delayed beyond these limits. Every day at 03:23 UTC the server checks which entries to remove. A new valid signup also triggers removal of expired counter windows. Deletion may have to wait for the next daily run. Service interruptions or leap-day calculations can cause longer delays. This does not extend your consent or the period for sending invitations.</p>
 <p><strong>"Discover" page:</strong> Your answers are kept only in the open browser tab (session storage) so that "back" works. They do not leave your device and are gone when you close the tab.</p>
 <h2>13. No ads, no tracking, no analytics</h2>
-<p>The app shows no ads, does not track you across other companies' apps and websites, and contains no analytics or crash reporting services. We only receive crash reports and feedback if you share them through Apple – for example with the iOS setting "Share With App Developers" or through TestFlight. Apple's privacy policy applies to that.</p>
+<p>We do not use personal data, including Apple Health data, for advertising, tracking or data trading. The app contains no analytics or crash reporting services. We receive crash reports and feedback only if you share them through Apple, for example via TestFlight. Apple’s privacy policy applies.</p>
 <h2>14. Your rights</h2>
 <p>You have the right of access (Art. 15 GDPR), rectification (Art. 16), erasure (Art. 17), restriction of processing (Art. 18) and data portability (Art. 20). You can object to processing based on our legitimate interest (Art. 21). You can withdraw consent at any time with effect for the future (Art. 7(3)) – sharing directly in the app. Much of this you can do yourself: edit your profile, take back sharing, delete your account, create a backup of your local data. For anything else, write to <a href="mailto:support@calcircleapp.com">support@calcircleapp.com</a>.</p>
 <p>We cannot see data that exists only on your device; only you can view, change and delete it.</p>
