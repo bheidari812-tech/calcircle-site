@@ -1,0 +1,28 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "de.caloriecircle.android",
+      "sha256_cert_fingerprints": [
+        "2B:2E:8B:D3:2B:E9:02:82:04:36:7A:17:59:45:1A:C0:E5:E5:E1:AF:8E:03:13:B8:49:39:6E:2E:A0:C3:76:E4",
+        "93:4C:92:B6:B7:03:C4:23:78:54:FC:8B:74:AF:2B:10:31:2C:F8:1C:45:AF:FD:28:FA:AB:B8:7B:E2:39:DC:B3",
+        "0E:D8:B9:F6:EB:75:46:0F:2F:3A:7D:E4:09:88:93:78:A3:68:08:5E:12:E5:E1:46:92:2F:4C:05:78:3B:BF:BE"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "de.caloriecircle.android.internal",
+      "sha256_cert_fingerprints": [
+        "11:85:3C:8D:8C:7B:60:18:50:BF:F2:B6:3D:14:51:5A:20:3B:F2:0F:0E:12:AB:4C:42:A8:52:A6:ED:7E:9F:23"
+      ]
+    }
+  }
+]
