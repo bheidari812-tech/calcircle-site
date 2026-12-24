@@ -1,6 +1,6 @@
 // The invitation page: calcircleapp.com/i/#<token>. With CalCircle installed, iOS opens the app straight from the
 // link (Universal Link, see /.well-known/apple-app-site-association) and this page never shows. Without the app it
-// shows the way in. The token stays in the URL fragment, which never reaches the web server; the page hands it only
+// says that the beta is closed and names the waitlist, never a way to install. The token stays in the URL fragment, which never reaches the web server; the page hands it only
 // to the app, through the calcircle:// button. The app and the server check it again (64 hex digits, hashed, seven
 // days, used once).
 
