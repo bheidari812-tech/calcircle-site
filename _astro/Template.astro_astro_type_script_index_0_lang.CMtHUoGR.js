@@ -1,0 +1,1 @@
+import{n as e}from"./sheets.BlwFhWV3.js";var t=document.querySelector(`[data-template]`);if(t){let n=e=>[...t.querySelectorAll(`input[name="${e}"]:checked`)].map(e=>e.value),r=()=>{t.querySelector(`[data-sheet]`).innerHTML=e({layout:n(`layout`)[0],columns:n(`column`)})};t.addEventListener(`input`,r),r(),t.querySelector(`[data-print]`).addEventListener(`click`,()=>print())}
