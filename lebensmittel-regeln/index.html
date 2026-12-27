@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="description" content="Was in die gemeinsame Lebensmitteldatenbank von CalCircle gehört, wie wir prüfen und wie du etwas meldest.">
+<title>Regeln für gemeinsame Lebensmittel – CalCircle</title>
+<link rel="alternate" hreflang="de" href="https://calcircleapp.com/lebensmittel-regeln/">
+<link rel="alternate" hreflang="en" href="https://calcircleapp.com/en/food-rules/">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<main class="doc">
+<header>
+<a class="brand" href="/">CalCircle</a>
+<p class="meta"><a href="/en/food-rules/" hreflang="en" lang="en">English version</a></p>
+<h1>Regeln für gemeinsame Lebensmittel</h1>
+</header>
+<p>In CalCircle gibt es eine gemeinsame Lebensmitteldatenbank (iPhone ab Build 32). Was du mit Konto anlegst oder korrigierst, hilft allen. Damit die Angaben stimmen, gelten diese Regeln.<br>
+Stand vom 27. Dezember 2026</p>
+
+<h2>Was hineingehört</h2>
+<ul>
+<li>Trag nur ein, was auf der Packung steht oder was du sicher weißt.</li>
+<li>Schreib nichts aus anderen Apps, Websites oder Datenbanken ab.</li>
+<li>Keine Werbung, keine Beleidigungen, keine Namen von Personen und keine Angaben über sie.</li>
+</ul>
+
+<h2>So prüfen wir</h2>
+<p>Jeder Beitrag wird automatisch auf Plausibilität, Dubletten und Widersprüche geprüft. Unauffälliges erscheint sofort bei allen, Auffälliges erst, wenn eine zweite Person ungefähr dasselbe angibt. Falsche Angaben und solche, die gegen diese Regeln verstoßen, halten wir zurück, berichtigen oder entfernen wir. Wer wiederholt falsche Angaben sendet, kann eine Zeit lang nichts mehr sofort veröffentlichen.</p>
+<p>Den Stand deiner Beiträge siehst du unter „Mein Konto“ › „Datenschutz“ › „Meine Beiträge“. Bist du mit einer Entscheidung nicht einverstanden, schreib uns. Dann sieht ein Mensch nach.</p>
+
+<h2 id="melden">Etwas melden</h2>
+<p>Falsche, beleidigende oder rechtswidrige Angaben meldest du an <a href="mailto:support@calcircleapp.com?subject=Lebensmittel%20melden">support@calcircleapp.com</a>. Nenne den Produktnamen oder Barcode und den Grund. Hältst du einen Eintrag für rechtswidrig, nenne bitte auch deinen Namen und bestätige, dass deine Angaben nach bestem Wissen stimmen. Wir bestätigen den Eingang und sagen dir, wie wir entschieden haben und was du dagegen tun kannst.</p>
+<p>Unter derselben Adresse erreichen uns Behörden, auf Deutsch oder Englisch.</p>
+
+<h2>Verlass dich nicht allein auf die Werte</h2>
+<p>Angaben können fehlen oder falsch sein. Maßgeblich ist die Verpackung. Nutze die Werte nicht für medizinische Entscheidungen, zum Beispiel um Insulin zu berechnen oder Allergene auszuschließen.</p>
+
+<h2>Was mit deinem Beitrag geschieht</h2>
+<p>Wir veröffentlichen die Angaben ohne Bezug zu dir. Du kannst sie zurückziehen und dem Ganzen jederzeit widersprechen. Was wir dazu speichern, steht in der <a href="/datenschutz/#lebensmitteldatenbank">Datenschutzerklärung, Abschnitt 5</a>.</p>
+
+<h2 id="offene-daten">Offene Daten</h2>
+<p>Ein Teil der Datenbank beruht auf <a href="https://world.openfoodfacts.org">Open Food Facts</a> und steht unter der <a href="https://opendatacommons.org/licenses/odbl/1-0/">Open Database License (ODbL) 1.0</a>, einzelne Inhalte unter der <a href="https://opendatacommons.org/licenses/dbcl/1-0/">Database Contents License (DbCL) 1.0</a>. Das gilt für alle Korrekturen an Produkten aus Open Food Facts und für jede Angabe, die von dort stammt. Für andere Angaben gilt diese Lizenz nicht.</p>
+<p>Alle Änderungen kannst du kostenlos, ohne Konto und maschinenlesbar abrufen:</p>
+<ul>
+<li>Adresse: <code>https://<wbr>rfsssrjnzlqicdkxanrw<wbr>.supabase.co<wbr>/rest/v1/rpc<wbr>/community_changes<wbr>?p_since=0</code></li>
+<li>Kopfzeile der Anfrage: <code>apikey: sb_publishable_WMXw-LyRsiKRxLBbpxExxg_nHE7I1bG</code></li>
+</ul>
+<p>Die Antwort ist JSON. Einträge mit <code>"stock":"off"</code> sind Korrekturen an Open Food Facts. Steht <code>more</code> auf <code>true</code>, frag mit dem Wert aus <code>next</code> als <code>p_since</code> weiter. Unsere Ausgangsdaten aus Open Food Facts liegen im <a href="https://github.com/bheidari812-tech/caloriecircle-data">öffentlichen Datenverzeichnis</a>.</p>
+<footer>
+<a href="/">Startseite</a> · <a href="/datenschutz/">Datenschutz</a> · <a href="/impressum/">Impressum</a> · <a href="mailto:support@calcircleapp.com">support@calcircleapp.com</a>
+</footer>
+</main>
+</body>
+</html>

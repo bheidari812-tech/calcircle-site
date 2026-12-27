@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="description" content="What belongs in CalCircle’s shared food database, how we check and how to report something.">
+<title>Rules for shared foods – CalCircle</title>
+<link rel="alternate" hreflang="de" href="https://calcircleapp.com/lebensmittel-regeln/">
+<link rel="alternate" hreflang="en" href="https://calcircleapp.com/en/food-rules/">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<main class="doc">
+<header>
+<a class="brand" href="/">CalCircle</a>
+<p class="meta"><a href="/lebensmittel-regeln/" hreflang="de" lang="de">Deutsche Fassung</a></p>
+<h1>Rules for shared foods</h1>
+</header>
+<p>CalCircle has a shared food database (iPhone from build 32). What you create or correct with an account helps everyone. These rules keep the entries right.<br>
+Updated 27 December 2026</p>
+
+<h2>What belongs in it</h2>
+<ul>
+<li>Only enter what is on the package or what you know for certain.</li>
+<li>Do not copy from other apps, websites or databases.</li>
+<li>No advertising, no insults, no names of people and nothing about them.</li>
+</ul>
+
+<h2>How we check</h2>
+<p>Every contribution is automatically checked for plausibility, duplicates and contradictions. Inconspicuous ones appear for everyone at once, conspicuous ones only when a second person states roughly the same. We hold back, correct or remove entries that are wrong or break these rules. If someone repeatedly sends wrong details, nothing from them is published at once for a while.</p>
+<p>You can see the state of your contributions under “Mein Konto” › “Datenschutz” › “Meine Beiträge” (account › privacy › my contributions). If you disagree with a decision, write to us. A person will then look into it.</p>
+
+<h2 id="report">Report something</h2>
+<p>Report wrong, insulting or unlawful entries to <a href="mailto:support@calcircleapp.com?subject=Report%20a%20food">support@calcircleapp.com</a>. State the product name or barcode and the reason. If you consider an entry unlawful, please also give your name and confirm that your statements are correct to the best of your knowledge. We confirm receipt and tell you what we decided and what you can do about it.</p>
+<p>Authorities can reach us at the same address, in German or English.</p>
+
+<h2>Do not rely on the values alone</h2>
+<p>Details can be missing or wrong. The package is what counts. Do not use the values for medical decisions, for example to calculate insulin or to rule out allergens.</p>
+
+<h2>What happens to your contribution</h2>
+<p>We publish the details without any link to you. You can withdraw them and object to all of it at any time. What we store is described in the <a href="/en/privacy/#food-database">privacy policy, section 5</a>.</p>
+
+<h2 id="open-data">Open data</h2>
+<p>Part of the database is based on <a href="https://world.openfoodfacts.org">Open Food Facts</a> and is available under the <a href="https://opendatacommons.org/licenses/odbl/1-0/">Open Database License (ODbL) 1.0</a>, individual contents under the <a href="https://opendatacommons.org/licenses/dbcl/1-0/">Database Contents License (DbCL) 1.0</a>. This applies to all corrections to products from Open Food Facts and to every detail that comes from there. This licence does not apply to other details.</p>
+<p>You can retrieve all changes free of charge, without an account and in machine-readable form:</p>
+<ul>
+<li>Address: <code>https://<wbr>rfsssrjnzlqicdkxanrw<wbr>.supabase.co<wbr>/rest/v1/rpc<wbr>/community_changes<wbr>?p_since=0</code></li>
+<li>Request header: <code>apikey: sb_publishable_WMXw-LyRsiKRxLBbpxExxg_nHE7I1bG</code></li>
+</ul>
+<p>The answer is JSON. Entries with <code>"stock":"off"</code> are corrections to Open Food Facts. If <code>more</code> is <code>true</code>, ask again with the value of <code>next</code> as <code>p_since</code>. Our source data from Open Food Facts is in the <a href="https://github.com/bheidari812-tech/caloriecircle-data">public data repository</a>.</p>
+<footer>
+<a href="/">Home</a> · <a href="/en/privacy/">Privacy</a> · <a href="/en/imprint/">Imprint</a> · <a href="mailto:support@calcircleapp.com">support@calcircleapp.com</a>
+</footer>
+</main>
+</body>
+</html>
